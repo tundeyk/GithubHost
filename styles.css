@@ -1,0 +1,41 @@
+h1{
+    background-color: aqua;
+
+}
+p{
+    color: blueviolet;
+}
+.curve{
+    background-color: rgb(15, 247, 15);
+}
+p.success.curve{
+    background-color: rgb(70, 236, 20);
+}
+#content{
+    background-color: #ebebeb;
+    padding: 20px;
+}
+
+div p{
+    background-color: blue;
+}
+
+a[href="http:www.sdg.com"]{
+    background-color: rgb(38, 0, 255);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+div{
+    color: lightcoral;
+    border: 1px solid grey;
+    margin: 40px;
+    font-weight: bold;
+}
+p{
+    border: inherit;
+    margin: inherit;
+    color: crimson;
+}
